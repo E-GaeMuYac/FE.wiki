@@ -36,3 +36,10 @@ redux, mobx, recoil 중 무엇보다 전역 상태 관리가 쉽고 간결하여
 -`inline-style`사용 시 코드가 깔끔하지 못하고 미디어 쿼리, 가상선택자를 사용할 수 없어 불편하다고 판단하였습니다.<br/>
 -`CSS-in-JS` 방식인 `styled-components` 사용 시 특정 파일 내에서만 사용하거나, JS처럼 의존성을 관리할 수 있으므로 네이밍 문제와 코드 유지보수 문제가 해결된다고 판단하였습니다.<br/>
 -또한 `props` 정보를 받을 수 있어서 조건부 스타일링에 용이합니다.
+
+
+<h1><img src="https://img.shields.io/badge/socket.io client-010101?style=for-the-badge&logo=socket.io&logoColor=ffffff"/></h1>
+
+**socket.io client 선택 이유** <br/>
+
+-사용자마다 고유의 방이 있어야했기 때문에 방 개념이 도입된 socket.io를 선택했습니다.<br/>
