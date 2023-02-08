@@ -39,7 +39,7 @@ redux, mobx, recoil 중 무엇보다 전역 상태 관리가 쉽고 간결하여
 
 --------------------------------------
 
-<h1><img src="https://img.shields.io/badge/socket.io client-010101?style=for-the-badge&logo=socket.io&logoColor=ffffff"/></h1>
+<h1 align="center"><img src="https://img.shields.io/badge/socket.io client-010101?style=for-the-badge&logo=socket.io&logoColor=ffffff"/></h1>
 
 **socket.io client 선택 이유** <br/>
 
