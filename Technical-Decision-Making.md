@@ -37,6 +37,7 @@ redux, mobx, recoil 중 무엇보다 전역 상태 관리가 쉽고 간결하여
 -`CSS-in-JS` 방식인 `styled-components` 사용 시 특정 파일 내에서만 사용하거나, JS처럼 의존성을 관리할 수 있으므로 네이밍 문제와 코드 유지보수 문제가 해결된다고 판단하였습니다.<br/>
 -또한 `props` 정보를 받을 수 있어서 조건부 스타일링에 용이합니다.
 
+--------------------------------------
 
 <h1><img src="https://img.shields.io/badge/socket.io client-010101?style=for-the-badge&logo=socket.io&logoColor=ffffff"/></h1>
 
